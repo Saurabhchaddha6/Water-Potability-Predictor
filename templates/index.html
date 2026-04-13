@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Quality Prediction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/styles.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center mb-4">Water Quality Prediction</h1>
+        <form action="/predict" method="post">
+            <div class="mb-3">
+                <label for="ph" class="form-label">pH</label>
+                <input type="number" class="form-control" id="ph" name="ph" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="hardness" class="form-label">Hardness</label>
+                <input type="number" class="form-control" id="hardness" name="hardness" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="solids" class="form-label">Solids</label>
+                <input type="number" class="form-control" id="solids" name="solids" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="chloramines" class="form-label">Chloramines</label>
+                <input type="number" class="form-control" id="chloramines" name="chloramines" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="sulfate" class="form-label">Sulfate</label>
+                <input type="number" class="form-control" id="sulfate" name="sulfate" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="conductivity" class="form-label">Conductivity</label>
+                <input type="number" class="form-control" id="conductivity" name="conductivity" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="organic_carbon" class="form-label">Organic Carbon</label>
+                <input type="number" class="form-control" id="organic_carbon" name="organic_carbon" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="trihalomethanes" class="form-label">Trihalomethanes</label>
+                <input type="number" class="form-control" id="trihalomethanes" name="trihalomethanes" step="0.01" required>
+            </div>
+            <div class="mb-3">
+                <label for="turbidity" class="form-label">Turbidity</label>
+                <input type="number" class="form-control" id="turbidity" name="turbidity" step="0.01" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
